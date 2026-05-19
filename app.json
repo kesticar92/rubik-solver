@@ -1,11 +1,25 @@
 {
   "expo": {
-    "name": "rubik-solver",
+    "name": "Rubik Solver",
     "slug": "rubik-solver",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "La app necesita la cámara para fotografiar las caras del cubo."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app necesita acceder a fotos para seleccionar imágenes del cubo."
+        }
+      ]
+    ],
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -13,13 +27,23 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.danielanupan.rubiksolver",
+      "infoPlist": {
+        "NSCameraUsageDescription": "La app necesita la cámara para fotografiar las caras del cubo.",
+        "NSPhotoLibraryUsageDescription": "La app necesita acceder a fotos para seleccionar imágenes del cubo."
+      }
     },
     "android": {
+      "package": "com.danielanupan.rubiksolver",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ],
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },

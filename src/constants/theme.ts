@@ -1,0 +1,35 @@
+export const theme = {
+  colors: {
+    background: '#0f172a',
+    surface: '#1e293b',
+    surfaceLight: '#334155',
+    primary: '#6366f1',
+    primaryDark: '#4f46e5',
+    text: '#f8fafc',
+    textMuted: '#94a3b8',
+    error: '#ef4444',
+    success: '#22c55e',
+    border: '#475569',
+    overlay: 'rgba(15, 23, 42, 0.85)',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+  },
+  radius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    full: 999,
+  },
+  fontSize: {
+    sm: 13,
+    md: 16,
+    lg: 20,
+    xl: 28,
+    xxl: 36,
+  },
+} as const;
